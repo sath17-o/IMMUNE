@@ -1,0 +1,16 @@
+{
+  "response_loss_after_commit": 80,
+  "scenarios": {
+    "ER1-W0": 20,
+    "ER1-W1": 20,
+    "ER2-IDEMPOTENT-RETRY": 20,
+    "ER3-W0": 20,
+    "ER3-W1": 20,
+    "ER4-BLIND-NONCONFLICT": 20,
+    "ER4-IFMATCH-NONCONFLICT": 20,
+    "ER4-NO-CONCURRENT": 20,
+    "ER4-READBACK-IFMATCH": 20,
+    "ER4-SAME-FIELD": 20
+  },
+  "total_runs": 200
+}
